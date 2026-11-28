@@ -1,5 +1,7 @@
 # RainFlow
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.09663-b31b1b.svg)](https://arxiv.org/abs/2611.09663)
+
 Paper: [*RainFlow: Flow Matching for Infrared-Only Quantitative Precipitation Estimation*](https://arxiv.org/abs/2611.09663) (arXiv:2611.09663)
 
 Precipitation retrieval via Conditional Flow Matching: a UNet learns to morph noise
