@@ -1,8 +1,10 @@
 # Flow Matching, direct rain-rate retrieval (power-law time sampling, k = 3)
 
 # ── data ──────────────────────────────────────────────────────────────────────
-data_csv: ./splits/train_split.csv
-val_csv:  ./splits/val_split.csv
+# The residual manifests: the same samples in the same order, plus a `rain_rate_det`
+# key that the direct model does not read, so one dataset serves both families.
+data_csv: ./splits/train_residual_split.csv
+val_csv:  ./splits/val_residual_split.csv
 norm_csv: ./normalisation_data/normalisation.csv
 # Conditioning channels (SEVIRI WV/IR bands), in model-input order.
 channels: WV_062,WV_073,IR_087,IR_097,IR_108,IR_120,IR_134

@@ -6,7 +6,7 @@ ckpt_name: best
 use_ema: true
 
 # ── data ──────────────────────────────────────────────────────────────────────
-data_csv: ./splits/test_residual_split.csv 
+data_csv: ./splits/test_residual_split.csv
 start_idx: 0
 end_idx: -1                # -1 = to the end
 

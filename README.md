@@ -41,13 +41,15 @@ Each training sample is a single `.npy` file holding a dict:
 
 - `rain_rate` — the target field, `[H, W]`.
 - one entry per conditioning channel (e.g. an IR/WV satellite band), also `[H, W]`.
-- `rain_rate_det` — the deterministic estimate `x_det`, `[H, W]` (residual mode only).
+- `rain_rate_det` — the deterministic estimate `x_det`, `[H, W]`, read only in residual
+  mode. Both modes use the same files.
 
 A CSV manifest per split lists the absolute path to every sample for that split. The
 training config's `channels` field picks which dict keys are used as conditioning, and
 in what order. Placeholder manifests showing the format are in
 [splits/placeholders/](splits/placeholders/): copy them to
-`splits/{train,val,test}_split.csv` and point them at your data.
+`splits/{train,val,test}_residual_split.csv` and point them at your data. Every
+config, direct and residual, reads these.
 
 Before training, both streams are transformed into model space using per-channel
 statistics from [normalisation_data/](normalisation_data/).

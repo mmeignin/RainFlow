@@ -12,7 +12,11 @@ splits/*.csv
 
 # configs: track only the published ones
 configs/*
+!configs/FM_version_3.yaml
+!configs/FM_version_4.yaml
 !configs/FM_version_6.yaml
+!configs/FM_residual_version_2.yaml
+!configs/FM_residual_version_4.yaml
 !configs/FM_residual_version_6.yaml
 !configs/infer*.yaml
 
