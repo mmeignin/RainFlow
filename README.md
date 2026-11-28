@@ -7,6 +7,10 @@
 Quantitative precipitation estimation from satellite infrared observations with
 conditional flow matching.
 
+<p align="center">
+  <img src="assets/graphical_abstract.png" alt="RainFlow graphical abstract" width="100%">
+</p>
+
 ## Idea
 
 The model doesn't predict rain rate directly. Instead it learns a velocity field
