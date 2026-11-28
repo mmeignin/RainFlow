@@ -113,7 +113,14 @@ def build_loader(cfg, channel_list, pipeline, csv_file, train):
 def train():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", required=True)
-    cfg = load_config(parser.parse_args().config)
+    parser.add_argument("--seed", type=int, default=None,
+                        help="training seed replicate: overrides the config seed and, when "
+                             "it differs, saves the run as <exp_name>_s<seed>")
+    args = parser.parse_args()
+    cfg = load_config(args.config)
+    if args.seed is not None and args.seed != cfg["seed"]:
+        cfg["seed"] = args.seed
+        cfg["exp_name"] = f"{cfg['exp_name']}_s{args.seed}"
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     set_seed(cfg["seed"])
