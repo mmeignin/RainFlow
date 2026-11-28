@@ -76,3 +76,20 @@ Python >= 3.10. Core dependencies:
 - `pyyaml` — config files
 - `matplotlib` — training/inference preview figures
 - `tqdm` — progress bars
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@misc{meignin2026rainflow,
+  title         = {RainFlow: Flow Matching for Infrared-Only Quantitative Precipitation Estimation},
+  author        = {Meignin, Matthieu and Mallet, C{\'e}cile and Viltard, Nicolas},
+  year          = {2026},
+  eprint        = {2611.09663},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.ao-ph},
+  doi           = {10.48550/arXiv.2611.09663},
+  url           = {https://arxiv.org/abs/2611.09663}
+}
+```
