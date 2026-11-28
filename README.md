@@ -1,11 +1,11 @@
 # RainFlow
 
-[![arXiv](https://img.shields.io/badge/arXiv-2611.09663-b31b1b.svg)](https://arxiv.org/abs/2611.09663)
+<p align="center">
+  <a href="https://arxiv.org/abs/2611.09663"><img src="https://img.shields.io/badge/arXiv-2611.09663-b31b1b.svg" alt="arXiv"></a>
+</p>
 
-Paper: [*RainFlow: Flow Matching for Infrared-Only Quantitative Precipitation Estimation*](https://arxiv.org/abs/2611.09663) (arXiv:2611.09663)
-
-Precipitation retrieval via Conditional Flow Matching: a UNet learns to morph noise
-into a rain-rate field, conditioned on satellite infrared imagery.
+Quantitative precipitation estimation from satellite infrared observations with
+conditional flow matching.
 
 ## Idea
 
